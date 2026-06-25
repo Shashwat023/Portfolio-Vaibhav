@@ -37,7 +37,7 @@ export default function Contact() {
           className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto"
         >
           <a
-            href="mailto:missmehak755@gmail.com"
+            href="mailto:missVaibhav755@gmail.com"
             className="group flex items-center gap-4 p-6 rounded-2xl border border-border/50 bg-muted/10 hover:border-primary/30 hover:bg-muted/30 transition-all"
           >
             <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary/20 transition-colors">
@@ -45,12 +45,12 @@ export default function Contact() {
             </div>
             <div className="text-left">
               <p className="text-sm font-bold text-foreground">Email</p>
-              <p className="text-xs text-muted-foreground">missmehak755@gmail.com</p>
+              <p className="text-xs text-muted-foreground">missVaibhav755@gmail.com</p>
             </div>
           </a>
 
           <a
-            href="https://github.com/Mehak-991"
+            href="https://github.com/Vaibhav-991"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-4 p-6 rounded-2xl border border-border/50 bg-muted/10 hover:border-primary/30 hover:bg-muted/30 transition-all"
@@ -60,12 +60,12 @@ export default function Contact() {
             </div>
             <div className="text-left">
               <p className="text-sm font-bold text-foreground">GitHub</p>
-              <p className="text-xs text-muted-foreground">Mehak-991</p>
+              <p className="text-xs text-muted-foreground">Vaibhav-991</p>
             </div>
           </a>
 
           <a
-            href="https://www.linkedin.com/in/mehak-verma99"
+            href="https://www.linkedin.com/in/Vaibhav-verma99"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-4 p-6 rounded-2xl border border-border/50 bg-muted/10 hover:border-primary/30 hover:bg-muted/30 transition-all"
@@ -75,7 +75,7 @@ export default function Contact() {
             </div>
             <div className="text-left">
               <p className="text-sm font-bold text-foreground">LinkedIn</p>
-              <p className="text-xs text-muted-foreground">mehak-verma99</p>
+              <p className="text-xs text-muted-foreground">Vaibhav-verma99</p>
             </div>
           </a>
 

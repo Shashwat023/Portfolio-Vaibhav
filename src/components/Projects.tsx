@@ -22,7 +22,7 @@ const PROJECTS = [
     icon: Clapperboard,
     accentColor: "text-primary",
     gradient: "from-violet-500/20 to-purple-500/20",
-    github: "https://github.com/Mehak-991/Movie-Recommendation-System-using-NLP-TF-IDF",
+    github: "https://github.com/Vaibhav-991/Movie-Recommendation-System-using-NLP-TF-IDF",
     live: "https://movie-recommendation-system-using-nlp-tf-u3tm.onrender.com",
     features: [
       "Built a content-based recommendation system using NLP techniques including TF-IDF vectorization and SVD for accurate similarity matching.",
@@ -46,7 +46,7 @@ const PROJECTS = [
     icon: House,
     accentColor: "text-emerald-400",
     gradient: "from-emerald-500/20 to-green-500/20",
-    github: "https://github.com/Mehak-991/California-House-Price-Prediction-Model",
+    github: "https://github.com/Vaibhav-991/California-House-Price-Prediction-Model",
     live: " https://california-house-price-prediction-model-9up5.onrender.com",
     features: [
       "Developed a Random Forest regression model (scikit-learn) to predict California house prices, trained on 20,640 housing records with numerical and categorical features.",
@@ -69,7 +69,7 @@ const PROJECTS = [
     icon: Sparkles,
     accentColor: "text-indigo-400",
     gradient: "from-indigo-500/20 to-purple-500/20",
-    github: "https://github.com/Mehak-991/SMS-Spam-Classification-System-using-NLP",
+    github: "https://github.com/Vaibhav-991/SMS-Spam-Classification-System-using-NLP",
     live: "https://sms-spam-classification-system-using-nlp-jrq2.onrender.com",
     features: [
       "Developed an NLP-based SMS Spam Classification System using TF-IDF vectorization and a scikit-learn classifier, trained on the UCI SMS Spam Collection dataset for binary text classification.",
@@ -92,7 +92,7 @@ const PROJECTS = [
     icon: Sparkles,
     accentColor: "text-indigo-400",
     gradient: "from-indigo-500/20 to-purple-500/20",
-    github: "https://github.com/Mehak-991/SEO-Engine-AI",
+    github: "https://github.com/Vaibhav-991/SEO-Engine-AI",
     live: "https://seo-engine-frontend.onrender.com",
     features: [
       "Developed an AI-powered content automation system that scrapes real-time e-commerce trend data and generates SEO-optimized blog posts using a large language model (Gemini 2.0 Flash).",

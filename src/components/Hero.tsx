@@ -48,7 +48,7 @@ export default function Hero() {
           transition={{ delay: 0.4, duration: 0.8 }}
           className="text-5xl sm:text-7xl md:text-8xl font-black tracking-tighter leading-[0.9]"
         >
-          <span className="gradient-text">Mehak Verma </span>
+          <span className="gradient-text">Vaibhav Verma </span>
         </motion.h1>
 
         {/* Tagline */}
@@ -90,9 +90,9 @@ export default function Hero() {
           className="flex items-center justify-center gap-4 mt-8"
         >
           {[
-            { icon: Github, href: "https://github.com/Mehak-991", label: "GitHub" },
-            { icon: Linkedin, href: "https://www.linkedin.com/in/mehak-verma99", label: "LinkedIn" },
-            { icon: Mail, href: "mailto:missmehak755@gmail.com", label: "Email" },
+            { icon: Github, href: "https://github.com/Vaibhav-991", label: "GitHub" },
+            { icon: Linkedin, href: "https://www.linkedin.com/in/Vaibhav-verma99", label: "LinkedIn" },
+            { icon: Mail, href: "mailto:missVaibhav755@gmail.com", label: "Email" },
           ].map(({ icon: Icon, href, label }) => (
             <a
               key={label}

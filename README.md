@@ -1,4 +1,4 @@
-# ✨ Mehak Verma — Portfolio
+# ✨ Vaibhav Verma — Portfolio
 
 <div align="center">
   <img src="public/portfolio-preview.png" alt="Portfolio Header" width="100%" />
@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://portfolio-meahk.vercel.app"><b>🌐 Live Site</b></a> •
-  <a href="https://github.com/Mehak-991"><b>📂 GitHub</b></a> •
-  <a href="https://www.linkedin.com/in/mehak-verma99"><b>🔗 LinkedIn</b></a>
+  <a href="https://github.com/Vaibhav-991"><b>📂 GitHub</b></a> •
+  <a href="https://www.linkedin.com/in/Vaibhav-verma99"><b>🔗 LinkedIn</b></a>
 </p>
 
 <p align="center">
@@ -27,22 +27,22 @@ I'm an **Aspiring AI/ML Engineer & Data Science Enthusiast**. I specialize in bu
 
 ### 🚀 Key Projects
 
-#### [1. CineMatch AI — Movie Recommendation System](https://github.com/Mehak-991/Movie-Recommendation-System-using-NLP-TF-IDF)
+#### [1. CineMatch AI — Movie Recommendation System](https://github.com/Vaibhav-991/Movie-Recommendation-System-using-NLP-TF-IDF)
 *Content-based recommendation pipeline using NLP.*
 - **Tech:** Python, Django, Scikit-Learn, TF-IDF, SVD.
 - **Highlights:** Sub-50ms response times for 1M+ records, fuzzy-matching search.
 
-#### [2. California House Price Predictor](https://github.com/Mehak-991/California-House-Price-Prediction-Model)
+#### [2. California House Price Predictor](https://github.com/Vaibhav-991/California-House-Price-Prediction-Model)
 *ML model for real estate price forecasting.*
 - **Tech:** Python, Scikit-Learn, Random Forest, GridSearchCV.
 - **Highlights:** 5-fold cross-validation, test RMSE of ~$47K.
 
-#### [3. SMS Spam Guard](https://github.com/Mehak-991/SMS-Spam-Classification-System-using-NLP)
+#### [3. SMS Spam Guard](https://github.com/Vaibhav-991/SMS-Spam-Classification-System-using-NLP)
 *Real-time SMS classification system.*
 - **Tech:** NLTK, Naive Bayes, Streamlit.
 - **Highlights:** 97.10% accuracy, 100% precision on test data.
 
-#### [4. SEO Engine AI](https://github.com/Mehak-991/SEO-Engine-AI)
+#### [4. SEO Engine AI](https://github.com/Vaibhav-991/SEO-Engine-AI)
 *AI-driven content automation system.*
 - **Tech:** FastAPI, Gemini 2.0 Flash, Playwright, React.
 - **Highlights:** Intent-aware blog generation, stealth scraping of e-commerce trends.
@@ -61,7 +61,7 @@ I'm an **Aspiring AI/ML Engineer & Data Science Enthusiast**. I specialize in bu
 ### 📂 Project Structure
 
 ```text
-Portfolio_Mehak/
+Portfolio_Vaibhav/
 ├── public/                 # Static assets (favicons, etc.)
 ├── src/
 │   ├── assets/             # Project images & media
@@ -83,7 +83,7 @@ Portfolio_Mehak/
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/Mehak-991/portfolio.git
+   git clone https://github.com/Vaibhav-991/portfolio.git
    ```
 2. **Install dependencies**
    ```bash
@@ -98,9 +98,9 @@ Portfolio_Mehak/
 
 ### 📫 Connect with Me
 
-[![Instagram](https://img.shields.io/badge/Instagram-vrmx__mehak99-grey?style=flat&logo=instagram&logoColor=b0c0c0&labelColor=8134af)](https://www.instagram.com/vrmx_mehak99)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mehak--verma99-blue?style=flat&logo=linkedin&logoColor=b0c0c0&labelColor=363D44)](https://www.linkedin.com/in/mehak-verma99)
-[![Email](https://img.shields.io/badge/Email-missmehak755@gmail.com-red?style=flat&logo=gmail&logoColor=b0c0c0&labelColor=363D44)](mailto:missmehak755@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-vrmx__Vaibhav99-grey?style=flat&logo=instagram&logoColor=b0c0c0&labelColor=8134af)](https://www.instagram.com/vrmx_Vaibhav99)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaibhav--verma99-blue?style=flat&logo=linkedin&logoColor=b0c0c0&labelColor=363D44)](https://www.linkedin.com/in/Vaibhav-verma99)
+[![Email](https://img.shields.io/badge/Email-missVaibhav755@gmail.com-red?style=flat&logo=gmail&logoColor=b0c0c0&labelColor=363D44)](mailto:missVaibhav755@gmail.com)
 
 <div align="center">
   <br />
