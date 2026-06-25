@@ -76,8 +76,8 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
           transition={{ duration: 0.5 }}
           className="text-4xl font-black tracking-tight"
         >
-          <span className="gradient-text">M</span>
-          <span className="text-foreground">ohit</span>
+          <span className="gradient-text">V</span>
+          <span className="text-foreground">aibhav</span>
           <span className="text-muted-foreground text-sm font-mono">.dev</span>
         </motion.div>
 

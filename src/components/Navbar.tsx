@@ -38,8 +38,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="text-xl font-black tracking-tight">
-            <span className="gradient-text">M</span>
-            <span className="text-foreground">ehak</span>
+            <span className="gradient-text">V</span>
+            <span className="text-foreground">aibhav</span>
             <span className="text-muted-foreground text-sm font-mono hidden sm:inline">.ai</span>
           </a>
 
